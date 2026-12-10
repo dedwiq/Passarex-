@@ -3,156 +3,164 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#090b0a">
-<meta name="description" content="Arquivo Passarex: catálogo de personagens, registros, ocorrências e documentos do universo de Os Bacanos.">
-<title>Arquivo Passarex | Registro de Entidades</title>
+<meta name="description" content="Arquivo de registros sobre Passarex: características, relatos de avistamentos, ocorrências e documentos relacionados.">
+<title>Passarex — Enciclopédia Livre</title>
 <style>
-:root{color-scheme:dark;--bg:#090b0a;--panel:#111613;--panel2:#171e19;--line:#354238;--text:#e5e9df;--muted:#9ca99c;--green:#b4d49a;--amber:#d7b879;--red:#bd7770;--mono:"Courier New",monospace;--serif:Georgia,"Times New Roman",serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#253126 0,#0b100d 48%,var(--bg) 80%);color:var(--text);font:15px/1.7 Arial,Helvetica,sans-serif}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:5;opacity:.12;background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(210,230,205,.09) 4px,transparent 5px);mix-blend-mode:screen}
-a{color:var(--green);text-decoration:none}a:hover{color:#e4f4d5;text-decoration:underline}button{font:inherit}
-.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
-header{border-bottom:1px solid var(--line);background:rgba(7,10,8,.88);position:sticky;top:0;z-index:10;backdrop-filter:blur(12px)}
-.head{min-height:68px;display:flex;align-items:center;gap:14px}.sigil{width:38px;height:38px;border:1px solid var(--green);display:grid;place-items:center;color:var(--green);font:25px var(--serif);transform:rotate(45deg)}.sigil span{transform:rotate(-45deg)}
-.brand{font:20px var(--serif);letter-spacing:.04em}.brand small{display:block;color:var(--muted);font:10px var(--mono);letter-spacing:.16em;text-transform:uppercase}
-nav{margin-left:auto;display:flex;gap:18px;flex-wrap:wrap;font:11px var(--mono);text-transform:uppercase;letter-spacing:.08em}nav a{color:#b6c1b2}
-main{padding:38px 0 70px}.eyebrow{font:11px var(--mono);letter-spacing:.17em;text-transform:uppercase;color:var(--green)}
-.hero{padding:42px 0 34px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1.15fr .85fr;gap:38px;align-items:center}
-h1{font:clamp(44px,7vw,78px)/.98 var(--serif);font-weight:400;letter-spacing:-.04em;margin:15px 0 18px}.hero p{max-width:650px;color:#bdc7b9;font-size:17px;line-height:1.7}.hero strong{color:var(--text)}
-.hero-art{position:relative;min-height:300px;border:1px solid var(--line);background:#0c100d;overflow:hidden;display:grid;place-items:center;padding:18px}
-.hero-art:before{content:"";position:absolute;inset:10px;border:1px solid rgba(180,212,154,.18)}.hero-art img{width:100%;max-height:330px;object-fit:contain;filter:grayscale(.35) contrast(1.08);position:relative;z-index:1}.stamp{position:absolute;right:17px;top:18px;border:1px solid var(--red);color:#d18d83;padding:5px 8px;font:10px var(--mono);letter-spacing:.12em;transform:rotate(5deg);z-index:2}.hero-meta{font:11px/1.9 var(--mono);color:var(--muted);margin-top:18px}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 17px;border:1px solid var(--green);background:var(--green);color:#10170f;font:12px var(--mono);font-weight:bold;letter-spacing:.06em;text-transform:uppercase}.btn:hover{background:#d7e8c7;color:#10170f;text-decoration:none}.btn.secondary{background:transparent;color:var(--green);border-color:var(--line)}.btn.secondary:hover{border-color:var(--green)}
-.status{display:flex;align-items:center;gap:9px;color:var(--muted);font:11px var(--mono);margin-top:18px}.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green)}
-.notice{margin:22px 0;padding:13px 16px;border-left:3px solid var(--amber);background:#17170f;color:#c8c3ad;font-size:13px}.notice b{color:#ead8aa}
-.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:25px 0 46px}.metric{border:1px solid var(--line);background:rgba(17,22,19,.8);padding:14px 16px}.metric b{display:block;color:var(--green);font:22px var(--serif)}.metric span{color:var(--muted);font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase}
-section{margin:48px 0}.section-head{display:flex;align-items:baseline;gap:13px;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:20px}.section-head .num{color:var(--green);font:12px var(--mono)}h2{font:30px var(--serif);font-weight:400;margin:0}.section-intro{max-width:760px;color:#b5c0b3;margin:0 0 20px}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{border:1px solid var(--line);background:linear-gradient(145deg,rgba(24,32,26,.95),rgba(13,17,14,.96));padding:18px}.card h3{font:21px var(--serif);font-weight:400;margin:0 0 7px;color:#e5ebdf}.card p{color:#b5c0b3;margin:0}.tag{display:inline-block;margin-bottom:10px;color:var(--green);font:10px var(--mono);letter-spacing:.12em;text-transform:uppercase}
-.feature{display:grid;grid-template-columns:260px 1fr;gap:22px;align-items:start}.portrait{border:1px solid var(--line);padding:7px;background:#0c100d}.portrait img{display:block;width:100%;height:auto}.caption{font:10px/1.5 var(--mono);color:var(--muted);padding:7px 2px 1px}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.shot{margin:0;border:1px solid var(--line);background:#0c100d;padding:7px}.shot img{width:100%;height:190px;object-fit:cover;display:block;filter:contrast(1.05) saturate(.7)}.shot figcaption{padding:9px 3px 3px;color:var(--muted);font:10px/1.5 var(--mono)}
-.timeline{border-left:1px solid var(--line);margin:25px 0 0 8px;padding-left:25px}.event{position:relative;padding:0 0 23px}.event:before{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--green);left:-30px;top:7px;box-shadow:0 0 0 4px #111a13}.event time{color:var(--green);font:10px var(--mono);letter-spacing:.1em}.event h3{font:20px var(--serif);font-weight:400;margin:3px 0}.event p{margin:0;color:#b5c0b3}
-.two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px}.quote{border-left:2px solid var(--green);padding:12px 17px;background:#121914;color:#d0d9ca;font:italic 18px/1.55 var(--serif);margin:20px 0}.small{font-size:12px;color:var(--muted)}
-footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);font:11px/1.8 var(--mono)}footer .footrow{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-@media(max-width:760px){.wrap{width:min(100% - 28px,620px)}.head{padding:10px 0;align-items:flex-start}.brand{font-size:17px}nav{gap:9px 13px;justify-content:flex-end;font-size:9px}.hero{grid-template-columns:1fr;padding-top:28px;gap:20px}.hero-art{min-height:220px}.metrics{grid-template-columns:1fr}.grid,.two-col{grid-template-columns:1fr}.feature{grid-template-columns:1fr}.portrait{max-width:300px}.gallery{grid-template-columns:repeat(2,1fr)}.shot img{height:150px}h2{font-size:26px}}
-@media(max-width:420px){.sigil{width:30px;height:30px;font-size:19px}.brand small{font-size:8px}nav{max-width:150px}.gallery{grid-template-columns:1fr}.shot img{height:auto;max-height:240px}}
+:root{--bg:#f8f9fa;--paper:#fff;--text:#202122;--muted:#54595d;--line:#a2a9b1;--soft:#eaecf0;--link:#0645ad;--visited:#6b3694;--notice:#fff8e7}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:12px}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Arial,Helvetica,sans-serif}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}a:visited{color:var(--visited)}
+header{background:var(--paper);border-bottom:1px solid var(--soft);padding:14px max(16px,calc((100% - 1220px)/2));display:flex;align-items:center;gap:13px}
+.logo{width:48px;height:48px;border:2px solid #72777d;border-radius:50%;display:grid;place-items:center;font:29px Georgia,serif;color:#54595d;flex-shrink:0}
+.brand{font:25px/1.1 Georgia,serif}.tagline{font-size:12px;color:var(--muted)}.edition{margin-left:auto;text-align:right;color:var(--muted);font-size:11px;letter-spacing:.07em}
+main{max-width:1220px;margin:auto;padding:22px 22px 55px}.tabs{display:flex;gap:18px;border-bottom:1px solid var(--line);margin-bottom:19px;font-size:14px;flex-wrap:wrap}.tabs a{padding:8px 0}.tabs .selected{font-weight:bold;color:var(--text);border-bottom:2px solid #36c}
+.warning{border:1px solid #c8ccd1;border-left:4px solid #a66b00;background:var(--notice);padding:11px 14px;margin:0 0 19px;font-size:13px}
+h1{font:400 clamp(31px,4vw,40px)/1.2 Georgia,'Times New Roman',serif;border-bottom:1px solid var(--line);padding:0 0 10px;margin:0 0 5px}
+.subline{font-size:12px;color:var(--muted);margin-bottom:15px}
+p{margin:0 0 13px}.lead{font-size:16px}
+.infobox{float:right;width:min(340px,42%);margin:0 0 20px 23px;border:1px solid var(--line);background:var(--bg);padding:5px;font-size:13px;line-height:1.45}
+.infobox h2{background:#eaecf0;text-align:center;margin:0;padding:8px;font:700 18px Arial,sans-serif}
+.infobox figure{margin:0;padding:8px}.infobox img{width:100%;display:block;height:auto}.caption{font-size:11px;color:var(--muted);text-align:center;margin-top:5px}
+.infobox table{width:100%;border-collapse:collapse}.infobox th,.infobox td{padding:6px 7px;border-top:1px solid var(--soft);vertical-align:top;text-align:left}.infobox th{width:38%}
+.toc{border:1px solid var(--line);background:var(--paper);padding:12px 18px 14px;width:fit-content;min-width:270px;max-width:100%;margin:22px 0;font-size:14px}.toc-title{text-align:center;font-weight:bold;margin-bottom:4px}.toc ol{margin:0;padding-left:24px}.toc ol ol{padding-left:22px}.toc li{padding:1px 0}
+h2.section{font:400 26px/1.3 Georgia,'Times New Roman',serif;border-bottom:1px solid var(--line);padding-bottom:5px;margin:31px 0 12px}h3{font:400 20px/1.4 Georgia,'Times New Roman',serif;margin:21px 0 8px}
+figure.article-image{margin:14px auto 16px;max-width:650px;border:1px solid var(--line);background:#f8f9fa;padding:5px}figure.article-image img{display:block;max-width:100%;height:auto;margin:auto;max-height:720px;object-fit:contain}figure.article-image figcaption{font-size:12px;color:var(--muted);text-align:center;padding:6px 4px 2px}
+.quote{border-left:3px solid var(--line);padding:8px 13px;margin:14px 0;color:var(--muted);font-style:italic}
+.references{font-size:13px;overflow-wrap:anywhere}.refnote{font-size:12px;color:var(--muted)}.badge{font-size:10px;border:1px solid var(--line);padding:1px 5px;vertical-align:2px;font-weight:bold;color:var(--muted)}
+footer{border-top:1px solid var(--line);margin-top:40px;padding-top:14px;color:var(--muted);font-size:12px}.toplink{font-size:13px}
+@media(max-width:700px){header{padding:12px 14px}.brand{font-size:21px}.edition{display:none}main{padding:15px 13px 40px}.infobox{float:none;width:100%;margin:15px 0 20px}.toc{width:100%}h2.section{font-size:24px}}
+@media print{header,.tabs,.toplink{display:none}body,main,.infobox,.toc{background:white}main{padding:0;max-width:none}}
 </style>
 </head>
 <body id="top">
-<header><div class="wrap head">
-  <div class="sigil"><span>P</span></div>
-  <div class="brand">ARQUIVO PASSAREX<small>Departamento de registros e ocorrências</small></div>
-  <nav aria-label="Navegação principal"><a href="#entidade">Entidade</a><a href="#universo">Universo</a><a href="#registros">Registros</a><a href="#incidente">Incidente 1367</a><a href="#jogo">O jogo</a></nav>
-</div></header>
-<main class="wrap">
-  <div class="eyebrow">Arquivo independente · Dossiê de entidade · Naviraí, MS</div>
-  <div class="hero">
-    <div>
-      <div class="eyebrow">Ficha de catalogação AP-001</div>
-      <h1>PASSAREX</h1>
-      <p>Uma figura com cabeça humana e corpo de pássaro. Um assobio reconhecível. Relatos, aparições e registros ligados a Naviraí e ao universo de <strong>Os Bacanos</strong>.</p>
-      <div class="actions"><a class="btn" href="https://odavyyy.github.io/registro-1367/" target="_blank" rel="noopener">▶ Acessar o jogo · Registro 1367</a><a class="btn secondary" href="#entidade">Consultar dossiê ↓</a></div>
-      <div class="status"><span class="dot"></span> ARQUIVO ATIVO <span>·</span> DOCUMENTAÇÃO EM EXPANSÃO</div>
-      <div class="hero-meta">IDENTIFICAÇÃO: PASSAREX / FIU FIU<br>LOCAL ASSOCIADO: NAVIRAÍ, MATO GROSSO DO SUL<br>REFERÊNCIA CRUZADA: REGISTRO 1367</div>
-    </div>
-    <div class="hero-art"><span class="stamp">REGISTRO NÃO OFICIAL</span><img src="passarex-esboco-arquivo.png" alt="Esboço de referência do Passarex"></div>
-  </div>
-  <div class="notice"><b>AVISO DE CATALOGAÇÃO:</b> Esta página reúne elementos da lore ficcional de Os Bacanos, materiais visuais e informações do jogo Registro 1367. Relatos apresentados como parte da ficção não devem ser interpretados como ocorrências reais verificadas.</div>
-  <div class="metrics">
-    <div class="metric"><b>1367</b><span>Registro central do arquivo</span></div>
-    <div class="metric"><b>Naviraí · MS</b><span>Local principal da narrativa</span></div>
-    <div class="metric"><b>Os Bacanos</b><span>Universo de origem</span></div>
-  </div>
+<header>
+  <div class="logo" aria-hidden="true">P</div>
+  <div><div class="brand">Arquivo Passarex</div><div class="tagline">Catálogo de registros, relatos e ocorrências</div></div>
+  <div class="edition">ARQUIVO DOCUMENTAL<br>REGISTROS EM CATALOGAÇÃO</div>
+</header>
+<main>
+<nav class="tabs" aria-label="Navegação">
+  <a class="selected" href="#top">Artigo</a><a href="#referencias">Referências</a><a href="#registro-1367">Adaptação interativa</a>
+</nav>
+<div class="warning"><strong>NOTA SOBRE A DOCUMENTAÇÃO:</strong> Os relatos reunidos nesta página possuem diferentes níveis de detalhamento e confirmação. Algumas informações são atribuídas a testemunhas ou a documentos cuja origem ainda não foi verificada. As descrições são apresentadas como registros em análise, e não como conclusões definitivas.</div>
+<h1>Passarex</h1>
+<div class="subline">Entidade relatada · Registros de ocorrência · Documentação em análise</div>
 
-  <section id="entidade">
-    <div class="section-head"><span class="num">01 /</span><h2>A entidade</h2></div>
-    <div class="feature">
-      <figure class="portrait"><img src="passarex-rosto.jpg" alt="Imagem de referência do rosto do Passarex"><figcaption class="caption">REFERÊNCIA VISUAL · ROSTO DO PASSAREX</figcaption></figure>
-      <div>
-        <p class="section-intro"><strong>Passarex</strong>, também associado ao chamado “fiu fiu”, é uma criatura de aparência aviária e rosto humano. Sua presença costuma ser representada à distância, em lugares comuns que passam a parecer estranhos quando ele aparece.</p>
-        <div class="grid">
-          <article class="card"><span class="tag">Identificação</span><h3>Aparência</h3><p>Corpo de pássaro, penas e cabeça de aparência humana. O visual usado no jogo parte do desenho de referência de Gustavo. A atualização v2.7 adotou esse desenho como modelo oficial do personagem no jogo inteiro.</p></article>
-          <article class="card"><span class="tag">Sinal característico</span><h3>O assobio</h3><p>O “fiu fiu” é um dos sinais mais associados à criatura. No jogo, o som funciona como pista de presença e aparece ligado a momentos de observação e perseguição.</p></article>
-          <article class="card"><span class="tag">Comportamento</span><h3>Observação</h3><p>Nas representações de terror, o Passarex pode surgir ao longe, mudar de posição quando o jogador desvia o olhar e se aproximar conforme certas escolhas.</p></article>
-          <article class="card"><span class="tag">Referência</span><h3>Canário da Aurax</h3><p>“Canal dos Passarinhos” é o nome da transmissão fictícia da fita que conduz o jogador para dentro da história. O apelido “Canário da Aurax” também aparece no material de divulgação do personagem.</p></article>
-        </div>
-      </div>
-    </div>
-  </section>
+<aside class="infobox">
+  <h2>Passarex</h2>
+  <figure>
+    <img src="passarex-esboco-arquivo.png" alt="Esboço atribuído ao Passarex em papel envelhecido">
+    <figcaption class="caption">Esboço atribuído a registros associados à entidade.</figcaption>
+  </figure>
+  <table>
+    <tr><th>Classificação</th><td>Entidade de natureza não determinada</td></tr>
+    <tr><th>Nome registrado</th><td>Passarex</td></tr>
+    <tr><th>Aparência</th><td>Amálgama de ave e traços humanos</td></tr>
+    <tr><th>Código narrativo</th><td>Incidente 1367</td></tr>
+    <tr><th>Local associado</th><td>Naviraí, Mato Grosso do Sul</td></tr>
+    <tr><th>Status dos relatos</th><td>Não verificados</td></tr>
+    <tr><th>Personagens relacionados</th><td><a href="#fiu-fiu">Passarex Fiu Fiu</a>; <a href="#douradex">Douradex</a></td></tr>
+  </table>
+</aside>
 
-  <section id="universo">
-    <div class="section-head"><span class="num">02 /</span><h2>Personagens e relações</h2></div>
-    <p class="section-intro">O arquivo se conecta a personagens, histórias e lugares que aparecem nas produções de Os Bacanos e no jogo Registro 1367. As descrições abaixo acompanham as relações apresentadas nesse material.</p>
-    <div class="grid">
-      <article class="card"><span class="tag">Entidade relacionada</span><h3>Douradex</h3><p>Personagem associado ao Passarex. Tem aparência dourada, óculos e corrente. No episódio narrativo de 1491, acompanha a viagem e orienta o rumo com a frase “É por ali, confia!”.</p></article>
-      <article class="card"><span class="tag">Personagem</span><h3>Pássaro das Esferas</h3><p>Figura capaz de conceder pedidos. Na missão do jogo, o Mago e o Macaco precisam pedir a ele as goiabas doces usadas para enfrentar o Passarex.</p></article>
-      <article class="card"><span class="tag">Personagem</span><h3>Pássaro Cocô</h3><p>Outro pássaro do universo. Para entregar as goiabas azedas, exige um refrigerante gelado comprado na Pobresa Conveniência.</p></article>
-      <article class="card"><span class="tag">Personagens</span><h3>Mago e Macaco</h3><p>Os dois conduzem parte da missão de preparação para o confronto. O Macaco monta as máquinas que disparam goiabas, enquanto o Mago participa da investigação e das conversas.</p></article>
-      <article class="card"><span class="tag">Registro 1491</span><h3>Colombo e Tonho</h3><p>Personagens que aparecem na sequência do navio. Colombo questiona o rumo indicado por Douradex, enquanto Tonho entrega o leme ao jogador.</p></article>
-      <article class="card"><span class="tag">Ameaça / ocorrência</span><h3>RataBrumga</h3><p>Personagem que aparece em Matagalé e em um minijogo de perseguição. Na história do resgate do Serjão, usa ataques subterrâneos e máquinas de goiaba.</p></article>
-      <article class="card"><span class="tag">Personagem</span><h3>Serjão dos Espetos</h3><p>Figura presente na avenida de Naviraí. Em uma das atualizações do jogo, é sequestrado pelo Passarex e precisa ser resgatado antes do confronto na praça.</p></article>
-      <article class="card"><span class="tag">Universo relacionado</span><h3>Clubex e Os Bacanos</h3><p>O Clubex reúne personagens e referências da Confraria. Depois do percurso principal, os Portões do Clubex apresentam o elenco, o monumento do 67, a placa dos Bacanos e o salão de segredos.</p></article>
-    </div>
-  </section>
+<p class="lead"><strong>Passarex</strong> é o nome associado a relatos sobre uma suposta entidade com corpo semelhante ao de uma ave e cabeça de aparência humana. Descrições atribuídas a observadores mencionam uma anatomia incomum e aparições em ambientes externos, geralmente registradas à distância. A origem dos relatos e a natureza da entidade permanecem sem confirmação independente.</p>
+<p>Os materiais associados ao nome incluem fotografias de baixa definição, esboços, relatos orais e referências a ocorrências específicas. Parte do conteúdo também menciona episódios antigos e personagens relacionados, embora a procedência de alguns documentos ainda não tenha sido estabelecida.</p>
 
-  <section id="registros">
-    <div class="section-head"><span class="num">03 /</span><h2>Registros visuais</h2></div>
-    <p class="section-intro">Imagens preservadas no acervo do projeto. As legendas identificam o contexto visual de cada arquivo.</p>
-    <div class="gallery">
-      <figure class="shot"><img src="passarex-registro-quarto.png" alt="Registro do Passarex em um quarto" loading="lazy"><figcaption>ARQUIVO 01 · APARIÇÃO EM AMBIENTE INTERNO</figcaption></figure>
-      <figure class="shot"><img src="passarex-registro-rua.png" alt="Registro do Passarex em uma rua" loading="lazy"><figcaption>ARQUIVO 02 · REGISTRO EM VIA PÚBLICA</figcaption></figure>
-      <figure class="shot"><img src="passarex-registro-noturno.png" alt="Registro noturno do Passarex" loading="lazy"><figcaption>ARQUIVO 03 · REGISTRO NOTURNO</figcaption></figure>
-      <figure class="shot"><img src="passarex-registro-comercio.png" alt="Registro do Passarex perto de comércio" loading="lazy"><figcaption>ARQUIVO 04 · ÁREA COMERCIAL</figcaption></figure>
-      <figure class="shot"><img src="passarex-esboco-arquivo.png" alt="Esboço do Passarex" loading="lazy"><figcaption>ARQUIVO 05 · ESBOÇO DE REFERÊNCIA</figcaption></figure>
-      <figure class="shot"><img src="passarex-rosto.jpg" alt="Detalhe do rosto do Passarex" loading="lazy"><figcaption>ARQUIVO 06 · REFERÊNCIA DO ROSTO</figcaption></figure>
-    </div>
-  </section>
+<nav class="toc" aria-label="Índice">
+  <div class="toc-title">Índice <span style="font-weight:normal">[<a href="#top">ocultar</a>]</span></div>
+  <ol>
+    <li><a href="#aparencia">Características e aparência</a></li>
+    <li><a href="#registros">Registros visuais</a></li>
+    <li><a href="#incidente-1367">Incidente 1367</a></li>
+    <li><a href="#fiu-fiu">Passarex Fiu Fiu</a></li>
+    <li><a href="#douradex">Douradex</a></li>
+    <li><a href="#estetica">Estética e narrativa</a></li>
+    <li><a href="#referencias">Fontes e documentos relacionados</a></li>
+    <li><a href="#registro-1367">Adaptação interativa: Registro 1367</a></li>
+  </ol>
+</nav>
 
-  <section id="incidente">
-    <div class="section-head"><span class="num">04 /</span><h2>Registro 1367</h2></div>
-    <p class="section-intro">O Registro 1367 é o jogo de terror em primeira pessoa que expande a narrativa do Arquivo Passarex. A história começa em Naviraí, em 24 de outubro de 1997, quando o jogador encontra uma fita VHS desconhecida do “Canal dos Passarinhos”. Ao assistir à gravação, é levado para dentro dela.</p>
-    <div class="two-col">
-      <div class="card"><span class="tag">Ponto de partida</span><h3>A fita de 1997</h3><p>O jogador começa em casa, diante de uma televisão e de uma fita que não reconhece. A partir daí, atravessa colinas de sonho, salas amarelas, uma sala de brincar com oito portas, o navio de 1491, uma sala branca com computador e cenários de Naviraí.</p></div>
-      <div class="card"><span class="tag">Estrutura narrativa</span><h3>Escolhas e observação</h3><p>Telefonemas, respostas à televisão, portas escolhidas, pistas encontradas e a atenção dada ao Passarex alteram o percurso e influenciam os finais.</p></div>
-    </div>
-    <div class="timeline">
-      <article class="event"><time>INÍCIO</time><h3>A casa e as colinas</h3><p>A fita começa em uma sala de casa. O jogador explora colinas de sonho, uma casinha rosa e sinais de que está sendo observado.</p></article>
-      <article class="event"><time>DESLOCAMENTO</time><h3>Salas amarelas e sala de brincar</h3><p>Corredores que parecem não terminar levam a uma sala com oito portas. A escolha define parte do cenário que virá depois.</p></article>
-      <article class="event"><time>REGISTRO 1491</time><h3>O navio</h3><p>A fita apresenta uma viagem pelo oceano com Douradex, Colombo e Tonho. O assobio do Passarex, no alto do mastro, orienta o caminho até a ilha.</p></article>
-      <article class="event"><time>NAVIRAÍ</time><h3>A avenida e o centro</h3><p>O percurso chega à avenida e ao centro de Naviraí, com a escola, a praça, a catedral, a Pobresa Conveniência e o IFMS Campus Naviraí. O Passarex pode ser visto em diferentes pontos da cidade.</p></article>
-      <article class="event"><time>CONFRONTO</time><h3>As goiabas e a luta</h3><p>O Mago e o Macaco ajudam a conseguir goiabas doces e azedas. Com as máquinas preparadas, o jogador enfrenta o Passarex.</p></article>
-      <article class="event"><time>DEPOIS DA FITA</time><h3>Os Portões do Clubex</h3><p>Após o final, o percurso segue para os Portões do Clubex, onde aparecem personagens, referências e elementos da Confraria.</p></article>
-    </div>
-  </section>
+<h2 class="section" id="aparencia">Características e aparência</h2>
+<p>As descrições atribuídas a testemunhas caracterizam o Passarex como uma criatura de anatomia híbrida: corpo coberto por penas, pernas e pés de ave e cabeça com traços humanos. Como os relatos não são uniformes, detalhes de proporção, coloração e comportamento podem variar.</p>
+<ul>
+  <li><strong>Forma:</strong> corpo predominantemente aviário com cabeça de traços humanos.</li>
+  <li><strong>Representação visual:</strong> desenhos a lápis, papel envelhecido, fotografias escuras e imagens de baixa qualidade.</li>
+  <li><strong>Comportamento descrito:</strong> relatos mencionam permanência silenciosa, observação à distância e aparições inesperadas; não há confirmação independente desses padrões.</li>
+  <li><strong>Relatos associados:</strong> há também narrativas de caráter humorístico e referências a episódios históricos cuja relação com a entidade não foi verificada.</li>
+</ul>
 
-  <section id="finais">
-    <div class="section-head"><span class="num">05 /</span><h2>Finais documentados</h2></div>
-    <p class="section-intro">O jogo registra três desfechos principais. O contador oculto “ele te notou” considera interações como atender o telefone, encarar o vulto, responder à TV, abrir determinadas portas e pintar os olhos na folha da escola.</p>
-    <div class="grid">
-      <article class="card"><span class="tag">Final A</span><h3>Fita ejetada</h3><p>O jogador acorda no sofá. A fita sai do videocassete e, ao longe, ainda é possível ouvir o “fiu fiu”.</p></article>
-      <article class="card"><span class="tag">Final B</span><h3>Conexão perdida</h3><p>Quando o Passarex percebe o jogador vezes suficientes, a luz apaga e a criatura aparece dentro de casa.</p></article>
-      <article class="card"><span class="tag">Final C · Secreto</span><h3>Registro 1368</h3><p>É o desfecho secreto do jogo. A página oficial dá pistas sobre sua descoberta, mas não revela o procedimento completo.</p></article>
-    </div>
-    <div class="quote">“Ele não fala. Só assobia.”</div>
-  </section>
+<h2 class="section" id="registros">Registros visuais</h2>
+<p>As imagens abaixo foram catalogadas entre os materiais associados ao Passarex. A data, o local exato e as circunstâncias de produção de parte dos registros não foram confirmados de forma independente.</p>
 
-  <section id="jogo">
-    <div class="section-head"><span class="num">06 /</span><h2>Acesse o jogo</h2></div>
-    <div class="card">
-      <span class="tag">Arquivo Passarex · Experiência interativa</span>
-      <h3>Registro 1367</h3>
-      <p>Jogo gratuito de terror em primeira pessoa, com estética PS1, VHS, analog horror e dreamcore. A versão atual indicada na página oficial é a v2.16, com Clubex reformulado, menu novo e três minigames adicionados em 9 de dezembro de 2026. Pode ser jogado no navegador em PC e celular.</p>
-      <div class="actions"><a class="btn" href="https://odavyyy.github.io/registro-1367/" target="_blank" rel="noopener">▶ Jogar Registro 1367</a><a class="btn secondary" href="https://odavyyy.github.io/registro-1367/" target="_blank" rel="noopener">Abrir página oficial ↗</a></div>
-      <p class="small" style="margin-top:15px">Versão informada no site: v2.16 · 9 de dezembro de 2026. Compatível com PC e celular. Contém sustos repentinos, luzes piscando e sons altos. A página oficial também oferece trailer, prints, atualizações, créditos e download.</p>
-    </div>
-  </section>
+<figure class="article-image">
+  <img src="passarex-rosto.jpg" alt="Retrato borrado associado à versão do Passarex" loading="lazy">
+  <figcaption>Imagem de baixa definição associada à descrição da cabeça da entidade. Origem e data não confirmadas.</figcaption>
+</figure>
 
-  <section id="producao">
-    <div class="section-head"><span class="num">07 /</span><h2>Criação e créditos</h2></div>
-    <div class="two-col">
-      <div class="card"><span class="tag">Personagem</span><h3>Passarex</h3><p>Criação de Gustavo. Rosto de Luís Eduardo.</p><h3 style="margin-top:17px">Douradex</h3><p>Personagem de Gustavo, com base visual de Luís Eduardo.</p><h3 style="margin-top:17px">Mago e Macaco</h3><p>Criação de Gustavo e José Cícero.</p><h3 style="margin-top:17px">Pássaro das Esferas</h3><p>Criação de Gustavo.</p></div>
-      <div class="card"><span class="tag">Produção do jogo</span><h3>Registro 1367</h3><p>Projeto feito por oDavyy em colaboração com Claude Code, agente de programação da Anthropic. A direção criativa, referências, clima, decisões visuais e ajustes foram conduzidos por Davy; o agente auxiliou no planejamento, programação, testes e correções.</p><p style="margin-top:12px">O jogo é um projeto de fã inspirado no universo de Os Bacanos, sem fins lucrativos. Os personagens e a lore pertencem aos seus criadores.</p><p style="margin-top:12px"><a href="https://odavyyy.github.io/registro-1367/" target="_blank" rel="noopener">Créditos completos e informações oficiais no site do jogo ↗</a></p></div>
-    </div>
-  </section>
-  <footer><div class="footrow"><span>ARQUIVO PASSAREX · CATÁLOGO DE PERSONAGENS E REGISTROS</span><span>DOCUMENTO EM EXPANSÃO · AP-001</span></div><p>Este arquivo é um material de referência do universo ficcional de Os Bacanos. Para jogar, consulte o site oficial do Registro 1367.</p><a href="#top">↑ Voltar ao início</a></footer>
+<figure class="article-image">
+  <img src="passarex-esboco-arquivo.png" alt="Desenho a lápis do Passarex em papel envelhecido" loading="lazy">
+  <figcaption>Esboço atribuído ao arquivo de registros, com representação de corpo aviário e cabeça de traços humanos.</figcaption>
+</figure>
+
+<figure class="article-image">
+  <img src="passarex-registro-quarto.png" alt="Fotografia noturna granulada com uma figura ao fundo" loading="lazy">
+  <figcaption>Registro noturno I — imagem atribuída a uma possível aparição. Local e data não confirmados.</figcaption>
+</figure>
+
+<figure class="article-image">
+  <img src="passarex-registro-rua.png" alt="Fotografia noturna de uma rua com uma figura distante" loading="lazy">
+  <figcaption>Registro noturno II — suposta aparição em área externa, conforme descrição associada ao arquivo.</figcaption>
+</figure>
+
+<figure class="article-image">
+  <img src="passarex-registro-noturno.png" alt="Fotografia noturna de baixa qualidade com figura distante" loading="lazy">
+  <figcaption>Registro noturno III — imagem de baixa visibilidade; não foi possível confirmar o que aparece ao fundo.</figcaption>
+</figure>
+
+<figure class="article-image">
+  <img src="passarex-registro-comercio.png" alt="Fachada comercial à noite com uma figura ao longe" loading="lazy">
+  <figcaption>Registro noturno IV — cena urbana associada a relatos ainda não verificados.</figcaption>
+</figure>
+
+<h2 class="section" id="incidente-1367">Incidente 1367</h2>
+<p>O <strong>Incidente 1367</strong> é a designação encontrada em materiais que mencionam possíveis aparições do Passarex nas proximidades de Naviraí, no Mato Grosso do Sul. Relatos associados ao caso descrevem movimentação incomum e a circulação de comunicados cujo emissor e autenticidade ainda não foram confirmados.</p>
+<p>Algumas versões do relato mencionam 67 supostas vítimas em um intervalo de três semanas. O número aparece em materiais atribuídos ao caso, mas não foi possível localizar confirmação independente ou documentação pública que comprove essa informação.</p>
+<div class="quote">“Este é um comunicado emergencial de segurança pública. Evite circular em áreas abertas após o anoitecer.” <span class="refnote">— trecho atribuído a uma gravação relacionada ao Incidente 1367; autenticidade não confirmada</span></div>
+<p>Em versões do comunicado, moradores seriam orientados a evitar áreas abertas após o anoitecer. Não há confirmação independente sobre a autoria, a circulação oficial ou a validade dessas orientações.</p>
+
+<h2 class="section" id="fiu-fiu">Passarex Fiu Fiu</h2>
+<p><strong>Passarex Fiu Fiu</strong> é uma denominação encontrada em narrativas associadas ao Passarex. Segundo um relato de caráter histórico-popular, a entidade teria avistado terras a oeste em 1491 e emitido o sinal “FIU FIU”, interpretado como uma orientação para navegar naquela direção. Não foram identificadas fontes históricas independentes que confirmem esse episódio.</p>
+<p>O episódio é atribuído a relatos posteriores e sua documentação permanece incerta. A associação com as navegações do século XV não foi corroborada por fontes históricas conhecidas.</p>
+
+<h2 class="section" id="douradex">Douradex</h2>
+<p><strong>Douradex</strong> é uma figura mencionada em materiais relacionados ao Passarex. Alguns relatos o descrevem como acompanhante ou auxiliar em episódios de navegação, associado à frase “É por ali, confia”. A relação entre as duas entidades e a origem dessa denominação ainda não foram esclarecidas.</p>
+
+<h2 class="section" id="estetica">Estética e narrativa</h2>
+<p>Os materiais catalogados apresentam registros de natureza variada: descrições de aparência, imagens de baixa qualidade, relatos de avistamento, comunicados atribuídos a órgãos públicos e narrativas históricas. A diferença de estilo e procedência entre esses itens exige cautela na interpretação.</p>
+<p>As fotografias e documentos são mantidos como itens de referência. Sempre que não houver confirmação de origem, data ou autoria, essa incerteza é indicada nas legendas e descrições.</p>
+
+<h2 class="section" id="referencias">Fontes e documentos relacionados</h2>
+<p>Os itens abaixo são mencionados em relatos e materiais associados ao caso. Sua autenticidade, autoria e procedência não foram verificadas de maneira independente.</p>
+<ol class="references">
+  <li><strong>Arquivo Naviraí — Dossiê 1367.</strong> Documento atribuído ao conjunto de registros do incidente; órgão emissor e autenticidade não confirmados.</li>
+  <li><strong>Comunicado de Segurança Pública: Incidente 1367.</strong> Transcrição atribuída a uma gravação de alerta; não há confirmação de emissão por autoridade pública.</li>
+  <li><strong>Caderno de Campo do Passarex.</strong> Conjunto de esboços e anotações cuja autoria e data permanecem desconhecidas.</li>
+  <li><strong>Relatos sobre Passarex Fiu Fiu e Douradex.</strong> Narrativas de circulação não determinada, com referências a episódios de navegação e personagens associados.</li>
+</ol>
+<p class="refnote">As imagens deste arquivo foram reunidas para catalogação. Não se atribui a elas data, autoria ou procedência que não estejam documentadas.</p>
+
+
+
+<h2 class="section" id="registro-1367">Adaptação interativa: Registro 1367</h2>
+<p>O <strong>Registro 1367</strong> é um jogo de terror em primeira pessoa desenvolvido posteriormente a esta documentação. O projeto utiliza a lenda do Passarex e elementos do universo narrativo apresentado neste arquivo como base para uma experiência interativa. A existência do jogo não constitui uma fonte independente para confirmar os relatos catalogados nesta página; trata-se de uma adaptação ficcional que expande e reorganiza esses elementos em formato de jogo.</p>
+<p>Na história do jogo, uma fita VHS do fictício “Canal dos Passarinhos” conduz o jogador por diferentes cenários ligados ao Passarex. A narrativa inclui referências a Naviraí, ao episódio atribuído a 1491, a Douradex e a outros personagens relacionados. Esses elementos são apresentados sob a perspectiva e a estrutura próprias do jogo, com cenas, desafios e desfechos que não fazem parte dos registros documentais originais.</p>
+<p>O título <strong>Registro 1367</strong> faz referência ao incidente catalogado neste arquivo. O jogo transforma esse material em uma narrativa de terror com estética de vídeo antigo, imagens de baixa resolução e exploração em primeira pessoa.</p>
+<p><strong>Informações do projeto:</strong> jogo gratuito para navegador, com versões para PC e celular. A página oficial reúne a experiência, atualizações, trailer, imagens e créditos de produção.</p>
+<p><a href="https://odavyyy.github.io/registro-1367/" target="_blank" rel="noopener"><strong>Acessar o jogo Registro 1367 ↗</strong></a></p>
+
+<footer>
+  <p>Arquivo Passarex — catálogo independente de relatos, imagens e documentos associados. Informações sem confirmação independente são identificadas como não verificadas.</p>
+  <p class="toplink"><a href="#top">Voltar ao topo</a></p>
+</footer>
 </main>
 </body>
 </html>
