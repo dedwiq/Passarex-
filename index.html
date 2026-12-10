@@ -53,6 +53,15 @@ ul,ol{padding-left:25px;margin:8px 0 20px}li{padding:3px 0}
 figure.article-image{margin:22px auto 25px;max-width:720px;border:1px solid #35413c;border-radius:10px;background:#111716;padding:8px;box-shadow:0 15px 35px #0005}
 figure.article-image img{display:block;max-width:100%;height:auto;margin:auto;max-height:720px;object-fit:contain;border-radius:5px;filter:saturate(.82)}
 figure.article-image figcaption{font-size:11px;color:#a3ada5;text-align:left;padding:10px 7px 3px;letter-spacing:.02em}
+.video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:22px 0 30px}
+.video-card{min-width:0;margin:0;padding:10px;border:1px solid #35413c;border-radius:10px;background:#111716;box-shadow:0 15px 35px #0005;overflow:hidden}
+.video-frame{position:relative;width:100%;aspect-ratio:16/9;margin-bottom:10px;border-radius:5px;background:#000;overflow:hidden}
+.video-frame iframe{position:absolute;inset:0;display:block;width:100%;height:100%;border:0}
+.video-card figcaption{padding:4px 3px 2px;color:#a3ada5;font-size:12px;line-height:1.5;text-align:left}
+.video-card figcaption strong{display:block;margin:5px 0 7px;color:#e8d5ad;font:500 17px/1.3 Georgia,"Times New Roman",serif;overflow-wrap:anywhere}
+.video-card figcaption .video-label{display:block;color:var(--muted);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.video-card figcaption a{font-size:12px}
+
 .quote{border-left:2px solid var(--accent);background:#171b18;padding:13px 17px;margin:19px 0;border-radius:0 7px 7px 0;color:#c8c9bd;font-style:italic}
 .references{font-size:13px;overflow-wrap:anywhere}.refnote{font-size:12px;color:var(--muted)}
 .badge{font-size:10px;border:1px solid var(--line);padding:2px 6px;vertical-align:2px;font-weight:bold;color:var(--muted);border-radius:4px}
@@ -63,6 +72,7 @@ footer{border-top:1px solid var(--line);margin-top:55px;padding-top:18px;color:#
 #jogo>p a strong{display:inline-block;background:var(--accent);color:#18150f;border-radius:7px;padding:11px 16px;font-size:14px;transition:transform .2s,background .2s}
 #jogo>p a:hover strong{background:#edc47c;transform:translateY(-1px)}
 @media(max-width:760px){
+ .video-grid{grid-template-columns:1fr;gap:14px}
  header{padding:15px 16px}.brand{font-size:22px}.edition{display:none}
  main{padding:22px 16px 48px}.tabs{width:100%;gap:4px}.tabs a{flex:1;text-align:center;padding:9px 10px;font-size:12px}
  .infobox{float:none;width:100%;margin:18px 0 24px}
@@ -127,6 +137,7 @@ footer{border-top:1px solid var(--line);margin-top:55px;padding-top:18px;color:#
     <li><a href="#navirai">A chegada a Naviraí</a></li>
     <li><a href="#hugo-ribeiro">Hugo Ribeiro e o homem sem cabeça</a></li>
     <li><a href="#fita-1997">Os registros de 1997</a></li>
+    <li><a href="#videos-arg">Vídeos: a história do ARG</a></li>
     <li><a href="#cronologia">Cronologia geral</a></li>
     <li><a href="#misterios">Questões em aberto</a></li>
     <li><a href="#estetica">Estética e narrativa</a></li>
@@ -220,6 +231,75 @@ footer{border-top:1px solid var(--line);margin-top:55px;padding-top:18px;color:#
 <p>Em outubro de 1997, uma fita VHS desconhecida teria sido encontrada em uma casa de Naviraí. O material trazia a identificação <strong>Canal dos Passarinhos</strong>. Segundo o relato, a fita foi encontrada em uma estante e colocada em um videocassete depois da meia-noite.</p>
 <p>A gravação apresentava uma sequência de ambientes incomuns, com aparência de sonho: colinas, salas amarelas aparentemente intermináveis e uma sala de brincar com oito portas. A experiência se relacionava à presença de Passarex e ao seu assobio, que funciona como uma marca reconhecível da criatura.</p>
 <p>A origem da fita e as circunstâncias de sua descoberta não estão confirmadas dentro dos registros. O material é importante para a mitologia porque conecta os relatos de Naviraí à linguagem visual de gravações domésticas, transmissões antigas e ambientes oníricos.</p>
+
+<h2 class="section" id="videos-arg">Vídeos · A história do ARG</h2>
+<p>Uma seleção de quatro vídeos reúne registros, imagens e acontecimentos relacionados ao Passarex e conta a história da <abbr title="Alternate Reality Game">ARG</abbr>, complementando a lore reunida nesta página. Os vídeos podem ser assistidos aqui ou abertos no YouTube. Conteúdos e afirmações sem confirmação independente permanecem em análise.</p>
+<div class="video-grid">
+  <figure class="video-card">
+    <div class="video-frame">
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/iIsSi3AD4K0"
+        title="Vídeo 01 — Incidente N° 1367 — PASSAREX (repost)"
+        loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen></iframe>
+    </div>
+    <figcaption>
+      <span class="video-label">Vídeo 01 · Bicho Sabido</span>
+      <strong>Incidente N° 1367 — PASSAREX (repost)</strong>
+      <a href="https://youtu.be/iIsSi3AD4K0" target="_blank" rel="noopener noreferrer">Assistir no YouTube ↗</a>
+    </figcaption>
+  </figure>
+  <figure class="video-card">
+    <div class="video-frame">
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/qqngHu51Jh8"
+        title="Vídeo 02 — passarex.mp4"
+        loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen></iframe>
+    </div>
+    <figcaption>
+      <span class="video-label">Vídeo 02 · Bicho Sabido</span>
+      <strong>passarex.mp4</strong>
+      <a href="https://youtu.be/qqngHu51Jh8" target="_blank" rel="noopener noreferrer">Assistir no YouTube ↗</a>
+    </figcaption>
+  </figure>
+  <figure class="video-card">
+    <div class="video-frame">
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/kZughnD4Tg0"
+        title="Vídeo 03 — nohead.exe"
+        loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen></iframe>
+    </div>
+    <figcaption>
+      <span class="video-label">Vídeo 03 · Bicho Sabido</span>
+      <strong>nohead.exe</strong>
+      <a href="https://youtu.be/kZughnD4Tg0" target="_blank" rel="noopener noreferrer">Assistir no YouTube ↗</a>
+    </figcaption>
+  </figure>
+  <figure class="video-card">
+    <div class="video-frame">
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/tOdK71sWPHc"
+        title="Vídeo 04 — sonho_passarex.mp4"
+        loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen></iframe>
+    </div>
+    <figcaption>
+      <span class="video-label">Vídeo 04 · Bicho Sabido</span>
+      <strong>sonho_passarex.mp4</strong>
+      <a href="https://youtu.be/tOdK71sWPHc" target="_blank" rel="noopener noreferrer">Assistir no YouTube ↗</a>
+    </figcaption>
+  </figure>
+</div>
 
 <h2 class="section" id="cronologia">Cronologia geral</h2>
 <ol>
