@@ -29,6 +29,8 @@ figure.article-image{margin:14px auto 16px;max-width:650px;border:1px solid var(
 footer{border-top:1px solid var(--line);margin-top:40px;padding-top:14px;color:var(--muted);font-size:12px}.toplink{font-size:13px}
 @media(max-width:700px){header{padding:12px 14px}.brand{font-size:21px}.edition{display:none}main{padding:15px 13px 40px}.infobox{float:none;width:100%;margin:15px 0 20px}.toc{width:100%}h2.section{font-size:24px}}
 @media print{header,.tabs,.toplink{display:none}body,main,.infobox,.toc{background:white}main{padding:0;max-width:none}}
+.tabs a{cursor:pointer}.tab-panel[hidden]{display:none}
+.game-link{display:inline-block;border:1px solid var(--line);padding:8px 13px;background:var(--paper);font-weight:bold}
 </style>
 </head>
 <body id="top">
@@ -38,9 +40,11 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding-top:14px;color:v
   <div class="edition">ARQUIVO DOCUMENTAL<br>REGISTROS EM CATALOGAÇÃO</div>
 </header>
 <main>
-<nav class="tabs" aria-label="Navegação">
-  <a class="selected" href="#top">Artigo</a><a href="#referencias">Referências</a><a href="#registro-1367">Adaptação interativa</a>
+<nav class="tabs" aria-label="Seções do Arquivo Passarex">
+  <a id="tab-documentacao" class="selected" href="#documentacao" data-tab="documentacao" role="tab" aria-selected="true">Documentação</a>
+  <a id="tab-jogo" href="#jogo" data-tab="jogo" role="tab" aria-selected="false">Registro 1367: o jogo</a>
 </nav>
+<section id="documentacao" class="tab-panel" role="tabpanel" aria-labelledby="tab-documentacao">
 <div class="warning"><strong>NOTA SOBRE A DOCUMENTAÇÃO:</strong> Os relatos reunidos nesta página possuem diferentes níveis de detalhamento e confirmação. Algumas informações são atribuídas a testemunhas ou a documentos cuja origem ainda não foi verificada. As descrições são apresentadas como registros em análise, e não como conclusões definitivas.</div>
 <h1>Passarex</h1>
 <div class="subline">Entidade relatada · Registros de ocorrência · Documentação em análise</div>
@@ -73,6 +77,15 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding-top:14px;color:v
     <li><a href="#incidente-1367">Incidente 1367</a></li>
     <li><a href="#fiu-fiu">Passarex Fiu Fiu</a></li>
     <li><a href="#douradex">Douradex</a></li>
+    <li><a href="#origem-ilha">Origem e civilização da ilha</a></li>
+    <li><a href="#constantinopla">1453: Constantinopla</a></li>
+    <li><a href="#tragedia-ilha">1492: a tragédia da ilha</a></li>
+    <li><a href="#perdicao">A Perdição</a></li>
+    <li><a href="#navirai">A chegada a Naviraí</a></li>
+    <li><a href="#hugo-ribeiro">Hugo Ribeiro e o homem sem cabeça</a></li>
+    <li><a href="#fita-1997">Os registros de 1997</a></li>
+    <li><a href="#cronologia">Cronologia geral</a></li>
+    <li><a href="#misterios">Questões em aberto</a></li>
     <li><a href="#estetica">Estética e narrativa</a></li>
     <li><a href="#referencias">Fontes e documentos relacionados</a></li>
     <li><a href="#registro-1367">Adaptação interativa: Registro 1367</a></li>
@@ -134,6 +147,65 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding-top:14px;color:v
 <h2 class="section" id="douradex">Douradex</h2>
 <p><strong>Douradex</strong> é uma figura mencionada em materiais relacionados ao Passarex. Alguns relatos o descrevem como acompanhante ou auxiliar em episódios de navegação, associado à frase “É por ali, confia”. A relação entre as duas entidades e a origem dessa denominação ainda não foram esclarecidas.</p>
 
+
+<h2 class="section" id="origem-ilha">Origem e civilização da ilha</h2>
+<p>Antes dos acontecimentos registrados na época moderna, Passarex fazia parte de uma antiga ilha habitada por outros indivíduos de sua espécie. Os habitantes possuíam uma civilização própria, com uma história e uma organização que ainda não foram totalmente detalhadas nos relatos disponíveis.</p>
+<p>Passarex era, inicialmente, um viajante. Percorria diferentes lugares e épocas, movido também por uma busca persistente por café. Esse interesse acompanha sua trajetória ao longo dos séculos e permanece importante mesmo depois dos acontecimentos que mudariam sua existência.</p>
+
+<h2 class="section" id="constantinopla">1453: Passarex em Constantinopla</h2>
+<p>Em 1453, Passarex esteve em Constantinopla durante os acontecimentos relacionados à queda da cidade. Naquele período, ainda era um viajante e participou dos eventos que cercaram a tomada de Constantinopla. Douradex também está ligado a essa parte de sua trajetória.</p>
+<p>Após esses acontecimentos, Passarex retornou à ilha onde vivia sua espécie. A passagem por Constantinopla integra a cronologia ficcional de sua vida e antecede a tragédia que atingiria sua civilização.</p>
+
+<h2 class="section" id="tragedia-ilha">1492: a viagem de Colombo e a tragédia da ilha</h2>
+<p>Em 1492, Passarex acompanhou a expedição de Cristóvão Colombo. Sua jornada continuava ligada à procura por café e às viagens que realizava pelo mundo. Durante a expedição, o grupo chegou à ilha habitada pela civilização dos Passarex.</p>
+<p>O encontro terminou em uma tragédia: os exploradores exterminaram a população da ilha. A civilização foi destruída, e o acontecimento tornou-se um dos pontos centrais da história de Passarex. Douradex está diretamente relacionado a esse episódio e carrega culpa por não ter conseguido impedir o massacre nem salvar Passarex do que viria depois.</p>
+
+<h2 class="section" id="perdicao">A Perdição</h2>
+<p>Após a destruição da ilha, Passarex passou pela chamada <strong>Perdição</strong>. Esse acontecimento marcou sua transformação. O antigo viajante, que percorria o mundo em busca de café, tornou-se a criatura perigosa descrita nos relatos modernos.</p>
+<p>A natureza exata da Perdição ainda não está esclarecida. Douradex carrega culpa por não ter conseguido salvar Passarex dessa transformação e pelo extermínio da população da ilha. A relação entre os dois é fundamental para compreender a trajetória posterior da criatura.</p>
+
+<h2 class="section" id="navirai">A chegada a Naviraí</h2>
+<p>Depois de sua transformação, Passarex chegou a Naviraí, no Mato Grosso do Sul. Sua presença na cidade está ligada a uma motivação específica: a busca pelo <strong>Café Naviraí</strong>. A procura por café, que já acompanhava o personagem em suas viagens históricas, continuou mesmo após a Perdição.</p>
+<p>Em Naviraí, os relatos passam a descrever uma ameaça aos moradores. As ocorrências mencionam aparições em avenidas e postes, presenças nas proximidades da catedral, desaparecimentos, mortes e pessoas que afirmam ter ouvido o assobio da criatura.</p>
+<p>Passarex raramente fala. Seu som característico é o <strong>“FIU FIU”</strong>, um assobio de duas notas, uma ascendente e outra descendente. Há também um aviso recorrente nos relatos: não encarar a criatura por muito tempo. A possibilidade de ser percebido por Passarex é tratada como um risco físico dentro da narrativa.</p>
+
+<h2 class="section" id="hugo-ribeiro">Hugo Ribeiro e o homem sem cabeça</h2>
+<p>Os materiais relacionados ao Incidente 1367 mencionam <strong>Hugo Ribeiro</strong>, um segurança de 25 anos que trabalhava nas proximidades do antigo hospital e da instalação de pesquisa associada ao caso.</p>
+<p>Outra figura recorrente é o chamado <strong>homem sem cabeça</strong>. Sua presença constitui um dos mistérios dessa parte da narrativa. Até o momento, sua relação exata com Passarex, com a instalação e com os acontecimentos do Incidente 1367 permanece indefinida.</p>
+
+<h2 class="section" id="fita-1997">Os registros de 1997: Canal dos Passarinhos</h2>
+<p>Em outubro de 1997, uma fita VHS desconhecida teria sido encontrada em uma casa de Naviraí. O material trazia a identificação <strong>Canal dos Passarinhos</strong>. Segundo o relato, a fita foi encontrada em uma estante e colocada em um videocassete depois da meia-noite.</p>
+<p>A gravação apresentava uma sequência de ambientes incomuns, com aparência de sonho: colinas, salas amarelas aparentemente intermináveis e uma sala de brincar com oito portas. A experiência se relacionava à presença de Passarex e ao seu assobio, que funciona como uma marca reconhecível da criatura.</p>
+<p>A origem da fita e as circunstâncias de sua descoberta não estão confirmadas dentro dos registros. O material é importante para a mitologia porque conecta os relatos de Naviraí à linguagem visual de gravações domésticas, transmissões antigas e ambientes oníricos.</p>
+
+<h2 class="section" id="cronologia">Cronologia geral</h2>
+<ol>
+  <li><strong>Origem:</strong> Passarex vive em uma ilha habitada por uma civilização de sua própria espécie e começa suas viagens pelo mundo. A busca por café acompanha sua trajetória.</li>
+  <li><strong>1453, Constantinopla:</strong> Passarex participa dos acontecimentos relacionados à queda da cidade. Douradex também está presente nessa parte de sua história.</li>
+  <li><strong>1491, Fiu Fiu:</strong> narrativa marítima envolvendo Passarex, Douradex e Tonho. O assobio “FIU FIU” transmite a orientação “Vá para oeste”. Douradex utiliza a frase “É por ali, confia”.</li>
+  <li><strong>1492, Colombo:</strong> a expedição chega à ilha dos Passarex e extermina sua população.</li>
+  <li><strong>A Perdição:</strong> Passarex sofre uma transformação. Douradex carrega a culpa por não ter conseguido salvá-lo.</li>
+  <li><strong>Época moderna, Naviraí:</strong> Passarex chega à cidade em busca do Café Naviraí. Surgem relatos de aparições e ataques.</li>
+  <li><strong>Incidente 1367:</strong> uma instalação de pesquisa e hospital abandonado é associada a registros de vítimas e à fuga de Passarex.</li>
+  <li><strong>Outubro de 1997:</strong> uma fita VHS identificada como Canal dos Passarinhos é encontrada em uma casa de Naviraí.</li>
+  <li><strong>Arquivo Passarex:</strong> relatos, gravações, documentos e investigações passam a ser reunidos em um arquivo.</li>
+  <li><strong>Registro 1367:</strong> parte desse universo ganha uma adaptação em formato de jogo.</li>
+</ol>
+<p class="refnote">A cronologia reúne acontecimentos da mitologia ficcional. A ordem entre alguns eventos modernos, especialmente a instalação ligada ao Incidente 1367 e a gravação de 1997, ainda pode ser refinada conforme novos materiais da história forem estabelecidos.</p>
+
+<h2 class="section" id="misterios">Questões ainda em aberto</h2>
+<ul>
+  <li>Qual foi a origem da civilização dos Passarex e como era sua organização?</li>
+  <li>O que provocou a Perdição?</li>
+  <li>Existiram sobreviventes da ilha além de Passarex?</li>
+  <li>Qual foi exatamente a participação de Douradex na tragédia e por que ele não conseguiu salvar Passarex?</li>
+  <li>Como Passarex chegou à instalação de pesquisa associada ao Incidente 1367?</li>
+  <li>Qual é a história completa de Hugo Ribeiro?</li>
+  <li>Quem ou o que é o homem sem cabeça?</li>
+  <li>Qual é a relação cronológica exata entre o Incidente 1367 e a fita de outubro de 1997?</li>
+</ul>
+<p>Esses pontos permanecem em aberto na documentação atual. Novos detalhes devem ser acrescentados quando fizerem parte da lore estabelecida.</p>
+
 <h2 class="section" id="estetica">Estética e narrativa</h2>
 <p>Os materiais catalogados apresentam registros de natureza variada: descrições de aparência, imagens de baixa qualidade, relatos de avistamento, comunicados atribuídos a órgãos públicos e narrativas históricas. A diferença de estilo e procedência entre esses itens exige cautela na interpretação.</p>
 <p>As fotografias e documentos são mantidos como itens de referência. Sempre que não houver confirmação de origem, data ou autoria, essa incerteza é indicada nas legendas e descrições.</p>
@@ -150,17 +222,62 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding-top:14px;color:v
 
 
 
-<h2 class="section" id="registro-1367">Adaptação interativa: Registro 1367</h2>
-<p>O <strong>Registro 1367</strong> é um jogo de terror em primeira pessoa desenvolvido posteriormente a esta documentação. O projeto utiliza a lenda do Passarex e elementos do universo narrativo apresentado neste arquivo como base para uma experiência interativa. A existência do jogo não constitui uma fonte independente para confirmar os relatos catalogados nesta página; trata-se de uma adaptação ficcional que expande e reorganiza esses elementos em formato de jogo.</p>
-<p>Na história do jogo, uma fita VHS do fictício “Canal dos Passarinhos” conduz o jogador por diferentes cenários ligados ao Passarex. A narrativa inclui referências a Naviraí, ao episódio atribuído a 1491, a Douradex e a outros personagens relacionados. Esses elementos são apresentados sob a perspectiva e a estrutura próprias do jogo, com cenas, desafios e desfechos que não fazem parte dos registros documentais originais.</p>
-<p>O título <strong>Registro 1367</strong> faz referência ao incidente catalogado neste arquivo. O jogo transforma esse material em uma narrativa de terror com estética de vídeo antigo, imagens de baixa resolução e exploração em primeira pessoa.</p>
-<p><strong>Informações do projeto:</strong> jogo gratuito para navegador, com versões para PC e celular. A página oficial reúne a experiência, atualizações, trailer, imagens e créditos de produção.</p>
-<p><a href="https://odavyyy.github.io/registro-1367/" target="_blank" rel="noopener"><strong>Acessar o jogo Registro 1367 ↗</strong></a></p>
 
+</section>
+<section id="jogo" class="tab-panel" role="tabpanel" aria-labelledby="tab-jogo" hidden>
+  <div class="warning"><strong>SEÇÃO DE PROJETO:</strong> Esta página apresenta uma adaptação interativa inspirada na mitologia documentada no Arquivo Passarex. Os acontecimentos e recursos exclusivos do jogo pertencem à sua narrativa.</div>
+  <h1>Registro 1367</h1>
+  <div class="subline">Experiência interativa · Terror em primeira pessoa · Projeto derivado do universo Passarex</div>
+  <p class="lead"><strong>Registro 1367</strong> é um jogo de terror em primeira pessoa criado a partir da mitologia do Passarex. O projeto adapta elementos do passado da criatura e dos registros modernos de Naviraí para uma experiência interativa, mantendo a estética de gravações antigas, imagens degradadas e ambientes oníricos.</p>
+  <h2 class="section">A fita: Canal dos Passarinhos</h2>
+  <p>A experiência parte de uma fita VHS encontrada em uma casa de Naviraí, em outubro de 1997. Identificada como <strong>Canal dos Passarinhos</strong>, a gravação conduz o jogador por cenários estranhos que parecem existir entre sonho e lembrança.</p>
+  <p>Entre os ambientes apresentados estão colinas de aparência onírica, salas amarelas que parecem não terminar e uma sala de brincar com oito portas. A fita apresenta sinais ligados ao universo do Passarex e à presença da criatura.</p>
+  <h2 class="section">Relação com a mitologia</h2>
+  <p>O jogo utiliza referências à chegada de Passarex a Naviraí, à sua busca pelo Café Naviraí, ao assobio “FIU FIU” e aos personagens ligados à sua história, incluindo Douradex. O Incidente 1367 funciona como identificação central do projeto e como elo com os relatos modernos reunidos na documentação.</p>
+  <p>O jogo também acrescenta situações próprias da experiência interativa. A exploração, os encontros e as consequências das escolhas pertencem à versão jogável da história e não devem ser confundidos com os registros documentais da outra aba.</p>
+  <h2 class="section">Características do jogo</h2>
+  <ul>
+    <li>Terror em primeira pessoa.</li>
+    <li>Estética visual inspirada em jogos de PS1 e gravações VHS.</li>
+    <li>Ambientes dreamcore, espaços vazios e cenários de aparência surreal.</li>
+    <li>Exploração de locais ligados à fita e à presença do Passarex.</li>
+    <li>Escolhas que influenciam o que Passarex sabe sobre o jogador.</li>
+  </ul>
+  <h2 class="section">Acessar o projeto</h2>
+  <p>O jogo está disponível para jogar pelo navegador. A página do projeto reúne a versão interativa e as informações de publicação.</p>
+  <p><a href="https://odavyyy.itch.io/registro-1367" target="_blank" rel="noopener"><strong>Jogar Registro 1367 no itch.io ↗</strong></a></p>
+  <p class="refnote">Página alternativa do projeto: <a href="https://odavyyy.github.io/registro-1367/" target="_blank" rel="noopener">Registro 1367 no GitHub Pages</a>.</p>
+  <h2 class="section">Créditos e continuidade</h2>
+  <p>Registro 1367 é uma extensão interativa do universo Passarex. A documentação desta página apresenta a mitologia e os acontecimentos de fundo; o jogo explora parte desse universo por meio de uma experiência de terror.</p>
+</section>
 <footer>
   <p>Arquivo Passarex — catálogo independente de relatos, imagens e documentos associados. Informações sem confirmação independente são identificadas como não verificadas.</p>
   <p class="toplink"><a href="#top">Voltar ao topo</a></p>
 </footer>
 </main>
+<script>
+(function(){
+  const tabs = Array.from(document.querySelectorAll('[data-tab]'));
+  const panels = Array.from(document.querySelectorAll('.tab-panel'));
+  function activate(name, updateHash){
+    tabs.forEach(tab=>{
+      const active = tab.dataset.tab === name;
+      tab.classList.toggle('selected', active);
+      tab.setAttribute('aria-selected', active ? 'true' : 'false');
+    });
+    panels.forEach(panel=>{
+      panel.hidden = panel.id !== name;
+    });
+    if(updateHash) history.replaceState(null, '', '#' + name);
+    window.scrollTo({top:0,behavior:'auto'});
+  }
+  tabs.forEach(tab=>tab.addEventListener('click',event=>{
+    event.preventDefault();
+    activate(tab.dataset.tab,true);
+  }));
+  if(location.hash === '#jogo') activate('jogo',false);
+  else activate('documentacao',false);
+})();
+</script>
 </body>
 </html>
