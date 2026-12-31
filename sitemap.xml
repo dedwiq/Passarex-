@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://dedwiq.github.io/Passarex-/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://dedwiq.github.io/Passarex-/passarex-esboco-arquivo.png</image:loc>
+      <image:caption>Esboço atribuído ao Passarex em papel envelhecido</image:caption>
+      <image:title>Esboço do Passarex</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dedwiq.github.io/Passarex-/passarex-rosto.jpg</image:loc>
+      <image:caption>Retrato borrado associado à versão do Passarex</image:caption>
+      <image:title>Retrato do Passarex</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dedwiq.github.io/Passarex-/passarex-registro-quarto.png</image:loc>
+      <image:caption>Registro noturno atribuído a uma possível aparição do Passarex</image:caption>
+      <image:title>Registro noturno do Passarex em ambiente interno</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dedwiq.github.io/Passarex-/passarex-registro-rua.png</image:loc>
+      <image:caption>Fotografia noturna de uma rua com uma figura distante associada ao Passarex</image:caption>
+      <image:title>Registro do Passarex em área externa</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dedwiq.github.io/Passarex-/passarex-registro-noturno.png</image:loc>
+      <image:caption>Fotografia noturna de baixa qualidade associada ao arquivo Passarex</image:caption>
+      <image:title>Registro noturno do arquivo Passarex</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dedwiq.github.io/Passarex-/passarex-registro-comercio.png</image:loc>
+      <image:caption>Fachada comercial à noite com figura distante, em registro associado ao Passarex</image:caption>
+      <image:title>Registro do Passarex próximo a estabelecimento comercial</image:title>
+    </image:image>
+  </url>
+</urlset>
