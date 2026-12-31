@@ -20,3 +20,8 @@ Depois da publicação pelo GitHub Pages, conferir:
 4. No Search Console, enviar `sitemap.xml` e solicitar a indexação da URL principal e, quando necessário, inspecionar as URLs das imagens.
 
 A indexação e a posição nos resultados são determinadas pelo Google e não podem ser garantidas por alterações no repositório.
+## Direitos autorais
+
+© 2026 Gustavo Mauricio (Dedwiq). Todos os direitos reservados.
+
+Os personagens, a mitologia, os textos, as ilustrações, a identidade visual e demais materiais originais do universo Passarex são protegidos por direitos autorais. Este repositório não concede licença para copiar, republicar, distribuir, adaptar ou explorar comercialmente esses materiais sem autorização prévia do titular. Materiais de terceiros, bibliotecas, ferramentas e recursos incorporados ao projeto permanecem sujeitos às respectivas licenças e aos direitos de seus autores.
