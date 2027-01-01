@@ -165,6 +165,7 @@ footer{border-top:1px solid var(--line);margin-top:55px;padding-top:18px;color:#
 <nav class="tabs" aria-label="Seções do Arquivo Passarex">
   <a id="tab-documentacao" class="selected" href="#documentacao" data-tab="documentacao" role="tab" aria-selected="true">Documentação</a>
   <a id="tab-jogo" href="#jogo" data-tab="jogo" role="tab" aria-selected="false">Registro 1367: o jogo</a>
+  <a id="tab-ocorrencias" href="#ocorrencias" data-tab="ocorrencias" role="tab" aria-selected="false">Ocorrências</a>
   <a id="tab-contato" href="#contato" data-tab="contato" role="tab" aria-selected="false">Contato</a>
 </nav>
 <section id="documentacao" class="tab-panel" role="tabpanel" aria-labelledby="tab-documentacao">
@@ -465,6 +466,18 @@ footer{border-top:1px solid var(--line);margin-top:55px;padding-top:18px;color:#
   <h2 class="section">Créditos e continuidade</h2>
   <p>Registro 1367 é uma extensão interativa do universo Passarex. A documentação desta página apresenta a mitologia e os acontecimentos de fundo; o jogo explora parte desse universo por meio de uma experiência de terror.</p>
 </section>
+<section id="ocorrencias" class="tab-panel" role="tabpanel" aria-labelledby="tab-ocorrencias" hidden>
+<h1>Ocorrências</h1>
+<div class="subline">Arquivo Passarex · Incidente 1367</div>
+<h2>Registro de ligação de emergência</h2>
+<p>Registro audiovisual associado a um relato de uma possível vítima do Passarex, no contexto dos acontecimentos de Naviraí, Mato Grosso do Sul.</p>
+<p><strong>Tipo de documento:</strong> ligação telefônica.</p>
+<p><strong>Data:</strong> não identificada.</p>
+<video id="registro-ligacao" controls preload="none" playsinline style="width:100%;max-width:720px;background:#111" src="ocorrencia-passarex.mp4"></video>
+<p id="registro-aviso" class="refnote">Arquivo audiovisual pendente de disponibilização.</p>
+<script>document.getElementById('registro-ligacao').addEventListener('loadedmetadata',()=>document.getElementById('registro-aviso').hidden=true);</script>
+<p class="refnote">Documento ficcional integrante do universo Registro 1367.</p>
+</section>
 <section id="contato" class="tab-panel" role="tabpanel" aria-labelledby="tab-contato" hidden>
   <h1>Contato</h1>
   <div class="subline">Comunicação · Arquivo Passarex</div>
@@ -501,7 +514,7 @@ footer{border-top:1px solid var(--line);margin-top:55px;padding-top:18px;color:#
     event.preventDefault();
     activate(tab.dataset.tab,true);
   }));
-  if(location.hash === '#jogo') activate('jogo',false);
+  if(tabs.some(tab=> '#'+tab.dataset.tab===location.hash)) activate(location.hash.slice(1),false);
   else activate('documentacao',false);
 })();
 </script>
