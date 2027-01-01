@@ -2,8 +2,8 @@
 
 Arquivo documental dedicado ao universo narrativo de Passarex, suas características, registros visuais, ocorrências, personagens relacionados e à adaptação interativa Registro 1367.
 
-## Site
-https://dedwiq.github.io/Passarex-/
+## Site oficial
+Este repositório contém o código-fonte do site. A documentação completa do personagem está disponível no [site oficial do Passarex](https://dedwiq.github.io/Passarex-/).
 
 ## Indexação e SEO
 - Metadados de título, descrição, canonical, Open Graph e Twitter Card em `index.html`.
